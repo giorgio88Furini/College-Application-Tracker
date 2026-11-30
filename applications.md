@@ -14,9 +14,10 @@
 
 | Scholarship | Latest confirmed status | Deadline | Next action | Source evidence (email subject and date) |
 |---|---|---|---|---|
-| Niche Class of 2027 Scholarship | A Scholarships.com promotional email lists this as a sponsored match. Eligibility, sponsor terms, and current details need confirmation; no application or award is confirmed. | June 30, 2027 (time zone not stated; email claim needs confirmation) | User: verify eligibility, terms, and the current deadline on the sponsor’s official page before deciding whether to apply. | “- Your Easy Scholarships with Deadlines Approaching” — 2026-11-29 |
+| Niche Class of 2027 Scholarship | A Scholarships.com promotional email lists this as a sponsored match. Eligibility, sponsor terms, and current details need confirmation; no application or award is confirmed. | June 30, 2027 (time zone not stated; email claim needs confirmation) | User: verify eligibility, terms, and the current deadline on the sponsor’s official page before deciding whether to apply. | “- Your Easy Scholarships with Deadlines Approaching” — 2026-11-29; 2026-11-30 |
 
 ## Change log
+- 2026-11-30: Reconfirmed the existing Niche Class of 2027 scholarship lead from a second Scholarships.com email. It repeats the email-stated June 30, 2027 deadline; eligibility and terms remain unverified. Malformed placeholder listings were excluded; no application or award is confirmed.
 - 2026-11-29: Added one named scholarship as an unverified lead separate from college application records; the email listed a June 30, 2027 deadline, while eligibility and terms remain unconfirmed. Ignored malformed placeholder listings; no application was submitted.
 - 2026-11-16: Marked the ASU Fall 2027 Nov. 1 priority date and Barrett Early Action date as passed (2026 inferred from the cycle). Whether later applications remain open needs confirmation; no application submission was confirmed.
 - 2026-10-29: Recorded the user’s Tetr entry-test eligibility inquiry. The thread contains no Tetr reply, test deadline, or application submission; no portal was accessed.
